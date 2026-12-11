@@ -1,14 +1,14 @@
 {
   "switch1": {
-    "text": "Aim Bot",
+    "text": "اسم قابلیت",
     "enabled": false
   },
   "switch2": {
-    "text": "Esp Mode",
+    "text": "اسم قابلیت",
     "enabled": false
   },
   "switch3": {
-    "text": "ßypass",
+    "text": "اسم قابلیت",
     "enabled": false
   }
 }

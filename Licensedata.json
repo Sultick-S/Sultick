@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "licence": "SULTICK",
+    "expire": "2027/01/10",
+    "max_devices": "1",
+    "allowed_devices": [
+      "1561d398408793af",
+      "UNLIMITED",
+      "365",
+      "all"
+    ]
+  }
+]

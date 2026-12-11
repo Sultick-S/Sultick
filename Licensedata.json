@@ -9,5 +9,13 @@
       "365",
       "all"
     ]
+  },
+  {
+    "licence": "RAiDER",
+    "expire": "2054/04/27",
+    "max_devices": "1",
+    "allowed_devices": [
+      "1561d398408793af"
+    ]
   }
 ]

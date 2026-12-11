@@ -1,0 +1,14 @@
+{
+  "switch1": {
+    "text": "Aim Bot",
+    "enabled": false
+  },
+  "switch2": {
+    "text": "Esp Mode",
+    "enabled": false
+  },
+  "switch3": {
+    "text": "ßypass",
+    "enabled": false
+  }
+}

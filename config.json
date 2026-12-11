@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "name": "Assembly-CSharp-patch.bytes",
+      "download_url": "https://raw.githubusercontent.com/R4IDER-YT/Free-ZyroX-F/refs/heads/main/Assembly-CSharp-patch.bytes",
+      "copy_destination": "/sdcard/Android/data/com.dts.freefiremax/files/",
+      "hash": "ae6144efe4b22ef3d3aa3ad7b072afba"
+    },
+    {
+      "name": "localConfig.json",
+      "download_url": "https://raw.githubusercontent.com/R4IDER-YT/Free-ZyroX-F/refs/heads/main/localConfig.json",
+      "copy_destination": "/sdcard/Android/data/com.dts.freefiremax/files/",
+      "hash": "937986cf4358f90a2a561e7252c30dd8"
+    }
+  ],
+
+  "delete_group_1": [
+    "localConfig.json",
+    "Assembly-CSharp-patch.bytes"
+  ],
+  "delete_group_2": [
+    "Assembly-CSharp-patch.bytes",
+    "localConfig.json"
+  ],
+  "delete_group_3": [
+    "Assembly-CSharp-patch.bytes",
+    "localConfig.json"
+  ],
+
+  "inject_switch1": [
+    "localConfig.json",
+    "Assembly-CSharp-patch.bytes"
+  ],
+  "inject_switch2": [
+    "Assembly-CSharp-patch.bytes",
+    "localConfig.json"
+  ],
+  "inject_switch3": [
+    "localConfig.json",
+    "Assembly-CSharp-patch.bytes"
+  ],
+
+  "targetpackage": "com.dts.freefiremax",
+  "timedelete": 60000,
+  "server_status": true
+}

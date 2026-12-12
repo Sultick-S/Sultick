@@ -11,16 +11,16 @@
     ]
   },
   {
-    "licence": "Sultick",
-    "expire": "2028/01/11",
+    "licence": "RAiDER",
+    "expire": "2027/01/11",
     "max_devices": "1",
     "allowed_devices": [
-      "7d9a733dbe72cf5b"
+      "1561d398408793af"
     ]
   },
   {
-    "licence": "RAiDER",
-    "expire": "2027/01/11",
+    "licence": "Sultick",
+    "expire": "2054/04/28",
     "max_devices": "1",
     "allowed_devices": [
       "1561d398408793af"

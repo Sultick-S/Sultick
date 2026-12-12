@@ -5,7 +5,7 @@
   },
   "switch2": {
     "text": "Aimlock",
-    "enabled": true
+    "enabled": false
   },
   "switch3": {
     "text": "Hologram",

@@ -9,6 +9,6 @@
   },
   "switch3": {
     "text": "باید یادت بدم",
-    "enabled": false
+    "enabled": true
   }
 }

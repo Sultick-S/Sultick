@@ -1,7 +1,7 @@
 {
   "switch1": {
     "text": "باید یادت بدم",
-    "enabled": false
+    "enabled": true
   },
   "switch2": {
     "text": "باید یادت بدم",

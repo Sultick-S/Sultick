@@ -9,6 +9,6 @@
   },
   "switch3": {
     "text": "Hologram",
-    "enabled": false
+    "enabled": true
   }
 }

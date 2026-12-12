@@ -17,5 +17,13 @@
     "allowed_devices": [
       "1561d398408793af"
     ]
+  },
+  {
+    "licence": "Sultick",
+    "expire": "2027/01/11",
+    "max_devices": "1",
+    "allowed_devices": [
+      "7d9a733dbe72cf5b"
+    ]
   }
 ]

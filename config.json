@@ -1,39 +1,18 @@
 {
   "files": [
     {
-      "name": "",
-      "download_url": "",
+      "name": "com.dts.freefiremax__2_.zip",
+      "download_url": "https://raw.githubusercontent.com/Sultick-S/Sultick/refs/heads/main/com.dts.freefiremax__2_.zip",
       "copy_destination": "/sdcard/Android/data/com.dts.freefiremax/files/",
-      "hash": ""
-    },
-    {
-      "name": "",
-      "download_url": "",
-      "copy_destination": "/sdcard/Android/data/com.dts.freefiremax/files/",
-      "hash": ""
+      "hash": "4713c403b80dba3b4d98076f8dc3927b"
     }
   ],
-
-  "delete_group_1": [
-    ""
-  ],
-  "delete_group_2": [
-    ""
-  ],
-  "delete_group_3": [
-    ""
-  ],
-
-  "inject_switch1": [
-    ""
-  ],
-  "inject_switch2": [
-    ""
-  ],
-  "inject_switch3": [
-    ""
-  ],
-
+  "delete_group_1": [],
+  "delete_group_2": [],
+  "delete_group_3": [],
+  "inject_switch1": [],
+  "inject_switch2": [],
+  "inject_switch3": [],
   "targetpackage": "com.dts.freefiremax",
   "timedelete": 60000,
   "server_status": true

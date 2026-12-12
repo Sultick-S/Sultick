@@ -14,6 +14,6 @@
   "inject_switch2": [],
   "inject_switch3": [],
   "targetpackage": "com.dts.freefiremax",
-  "timedelete": 360000,
+  "timedelete": 3600000,
   "server_status": true
 }
